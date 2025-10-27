@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function cambiarColor(){
+            const notitas= document.getElementsByClassName('nota');
+            for(var i=0; i<notitas.length; i++){
+
+            notitas[i].style.color="green";}
+        }
+        function cambiarColor2(){
+            const notitas2= document.getElementsByClassName('nota2');
+            for(var i=0; i<notitas2.length; i++){
+
+            notitas2[i].style.color="red";}
+        }
+    </script>
+</head>
+<body>
+    <h1>Ejercicio 2: CAMBIAR COLOR A VARIOS ELEMENTOS</h1>
+    <hr>
+
+    <p class="nota">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt, minima. Aperiam, iusto aspernatur excepturi vero quo ab fuga consequuntur dolor quas nesciunt animi ut minima harum unde ratione laudantium officiis?</p>
+    <p class="nota">Sed, excepturi? Sit perspiciatis doloribus, velit asperiores corporis amet non odio voluptatum quaerat quod numquam iusto libero aperiam, minima sunt facere unde obcaecati quia ut quae maiores nostrum recusandae beatae.</p>
+    <p class="nota">Deleniti, possimus eius similique assumenda officia consectetur neque eveniet voluptate magnam, ipsum iure, ab voluptatum laboriosam atque repellat delectus. Ipsam aliquam a maiores. Nisi error earum similique ipsum consectetur ratione?</p>
+    <input type="button" value="cambiar color" onclick="cambiarColor();">
+    <br>
+    <br>
+     <p class="nota2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt, minima. Aperiam, iusto aspernatur excepturi vero quo ab fuga consequuntur dolor quas nesciunt animi ut minima harum unde ratione laudantium officiis?</p>
+    <p class="nota2">Sed, excepturi? Sit perspiciatis doloribus, velit asperiores corporis amet non odio voluptatum quaerat quod numquam iusto libero aperiam, minima sunt facere unde obcaecati quia ut quae maiores nostrum recusandae beatae.</p>
+    <p class="nota2">Deleniti, possimus eius similique assumenda officia consectetur neque eveniet voluptate magnam, ipsum iure, ab voluptatum laboriosam atque repellat delectus. Ipsam aliquam a maiores. Nisi error earum similique ipsum consectetur ratione?</p>
+    <input type="button" value="cambiar color" onclick="cambiarColor2();">
+    <br>
+    <br>
+    <a href="index.html"> inicio</a>
+</body>
+</html>

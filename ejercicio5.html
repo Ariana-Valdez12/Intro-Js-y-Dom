@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+      var contador=0;
+        function contar(){
+            contador ++;
+            document.getElementById("contadorClic").innerText=contador;
+        }
+
+
+
+    </script>
+</head>
+<body>
+    <h1>Ejercicio 5: CONTADOR DE CLICS</h1>
+    <hr>
+    <p>contador de clics:</p>
+    <p id="contadorClic">0</p>
+
+    <input type="button" value="haz clic" onclick="contar();">
+    <br>
+    <a href="index.html">inicio</a>
+
+</body>
+</html>

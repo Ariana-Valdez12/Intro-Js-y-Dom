@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+         function cambiarColor(){
+            const secciones=document.querySelectorAll(".seccion");
+            secciones.forEach(function(sec){
+                sec.style.backgroundColor="green";
+                sec.style.color="white";
+            });
+        }
+    </script>
+</head>
+<body>
+    <h1>Ejercicio 4: CAMBIAR EL FONDO A VARIAS SECCIONES</h1>
+    <hr>
+    <div>
+        <section class="seccion">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima recusandae deleniti odio fugiat ratione dolores, sapiente voluptatibus eaque hic voluptates illo quo cupiditate laborum enim molestiae, placeat architecto voluptatem. Facere.</section>
+        <section class="seccion">Impedit, ad! Ullam, est dicta molestias doloremque cum voluptatum commodi quas tenetur tempora hic, molestiae in obcaecati veritatis veniam sit repellat vel cupiditate fugiat nemo, quibusdam blanditiis eum quae quo?</section>
+        <section class="seccion">Quia, sint. Tempore magnam corrupti nisi cum, id recusandae, dignissimos suscipit quae natus nemo veniam. Cumque harum odio nobis! Fuga provident deserunt assumenda eos, iusto ratione iste officiis ipsam nam.</section>
+    </div>
+
+    <input type="button" value="cambiar" onclick="cambiarColor()">
+    <br>
+    <br>
+    <a href="index.html">inicio</a>
+</body>
+</html>

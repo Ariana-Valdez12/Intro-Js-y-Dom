@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostrar y Ocultar Imagen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        function cambiar(){
+            const imagen = document.querySelector("#imagen"); 
+            const boton = document.querySelector("#cambiatboton");     
+ 
+            if(imagen.style.display == "none"){
+                imagen.style.display = "block";
+                boton.value = "Ocultar";
+            } else {
+                imagen.style.display = "none";
+                boton.value = "Mostrar";
+            }
+        }
+    </script>
+ 
+</head>
+<body>
+ 
+    <h1>Mostrar y Ocultar una Imagen</h1>
+    <hr>
+    <input id="cambiarboton" type="button" value="Ocultar" onclick="cambiar()">
+    <br>
+    <img id="imagen" src="images/mono.jpg" alt="mono">
+    <br>
+    <a href="index.html">inicio</a>
+</body>
+</html>
+ 
